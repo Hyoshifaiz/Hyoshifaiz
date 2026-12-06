@@ -30,4 +30,5 @@ I use AI agents to build fast, and I stay responsible for the result: a clear br
 
 - Upwork: _add your profile link here_
 - LinkedIn: _add your profile link here_
-- WhatsApp or email: _add your contact here_
+- WhatsApp: +62 858-2025-7268
+- email: hyoshifaiz@gmail.com
