@@ -27,8 +27,7 @@ A responsive five-page cafe website with a working cart, WhatsApp checkout, cont
 I use AI agents to build fast, and I stay responsible for the result: a clear brief, a review of the code and design, testing on real screen sizes, fixes, and deployment.
 
 ## Get in touch
-
+- email: hyoshifaiz@gmail.com
+- WhatsApp: +62 858-2025-7268
 - Upwork: _add your profile link here_
 - LinkedIn: _add your profile link here_
-- WhatsApp: +62 858-2025-7268
-- email: hyoshifaiz@gmail.com
